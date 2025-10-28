@@ -1,0 +1,124 @@
+/* Diseño base */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+  }
+  
+  /* Contenedor principal */
+  main {
+    max-width: 800px;
+    margin: auto;
+    background-color: #fff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  }
+  
+  /* Título */
+  h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+  }
+  
+  /* Etiqueta y campo de texto */
+  label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  
+  input[type="text"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 1rem;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-sizing: border-box;
+  }
+  
+  /* Botones */
+  button {
+    padding: 12px 20px;
+    font-size: 1rem;
+    border: none;
+    border-radius: 8px;
+    margin: 5px 5px 15px 0;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+  }
+  
+  #btn-agregar {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  #btn-eliminar {
+    background-color: #dc3545;
+    color: white;
+  }
+  
+  #btn-editar {
+    background-color: #ffc107;
+    color: white;
+  }
+  
+  #btn-exportar {
+    background-color: #17a2b8;
+    color: white;
+  }
+  
+  button:hover {
+    opacity: 0.9;
+  }
+  
+  /* Tabla de tareas */
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+  }
+  
+  th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ccc;
+  }
+  
+  th {
+    background-color: #007bff;
+    color: white;
+  }
+  
+  td button {
+    font-size: 0.9rem;
+    padding: 6px 12px;
+    margin-right: 5px;
+  }
+  
+  /* Responsive: para pantallas pequeñas */
+  @media (max-width: 600px) {
+    main {
+      padding: 20px;
+    }
+  
+    h1 {
+      font-size: 1.5rem;
+    }
+  
+    button {
+      width: 100%;
+      margin-bottom: 10px;
+    }
+  
+    td button {
+      display: block;
+      width: 100%;
+      margin: 5px 0;
+    }
+  }
+  
